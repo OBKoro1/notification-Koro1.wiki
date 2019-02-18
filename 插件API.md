@@ -53,6 +53,8 @@ notificationClass.notificationEvent(eventObj);
 * 参数：无
 * 用法：
 
+推送通知，前提是用户已经[授权](https://github.com/OBKoro1/notification-Koro1/wiki/%E6%8F%92%E4%BB%B6%E6%95%B0%E6%8D%AE#state)。
+
 ```js
 notificationClass.userAgreed(); // 直接调用
 ```
